@@ -1,0 +1,9 @@
+node_modules
+.tools
+.next
+out
+data/*.db
+data/*.db-journal
+.env
+.env.local
+npm-debug.log*
